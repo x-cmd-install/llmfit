@@ -14,13 +14,13 @@ x install llmfit
 
 ## 代码洞察
 
-合计: **959,656** 行代码（覆盖前 5 种语言、共 **672** 个文件）。
+合计: **994,074** 行代码（覆盖前 5 种语言、共 **672** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 880,191 | 0 | 0 | 584 |
-| Rust | 64,097 | 3,977 | 6,486 | 48 |
-| Python | 5,934 | 595 | 825 | 12 |
+| Json | 914,010 | 0 | 0 | 584 |
+| Rust | 64,592 | 4,007 | 6,527 | 48 |
+| Python | 6,038 | 625 | 836 | 12 |
 | Jsx | 2,886 | 16 | 285 | 14 |
 | JavaScript | 2,818 | 22 | 175 | 14 |
 
@@ -31,51 +31,51 @@ x install llmfit
 
 ## 发布
 
-- **最新版本**: `v1.1.21` (2026-11-23)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v1.1.22` (2026-12-02)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 39,524 · **Fork**: 2,567 · **开放 issue**: 302 · **贡献者**: 169
+- **Star**: 39,548 · **Fork**: 2,571 · **开放 issue**: 305 · **贡献者**: 170
 
 ## 累计统计
 
-- **发布数**: 139 · **已合并 PR**: 736 · **开放 PR**: 28 · **已关闭 issue**: 264 · **开放 issue**: 38 · **提交数**: 1418
+- **发布数**: 140 · **已合并 PR**: 743 · **开放 PR**: 26 · **已关闭 issue**: 266 · **开放 issue**: 39 · **提交数**: 1425
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 52 | 21 | 5 | 9 | 48 |
-| last60d | 2026-10-02 | 5 | 138 | 25 | 14 | 14 | 184 |
-| 90d | 2026-09-02 | 9 | 213 | 25 | 32 | 18 | 248 |
-| last180d | 2026-06-04 | 32 | 481 | 27 | 97 | 25 | 606 |
-| 360d | 2025-12-06 | 100 | 735 | 28 | 264 | 38 | 1151 |
-| last720d | 2024-12-11 | 100 | 735 | 28 | 264 | 38 | 1418 |
+| 30d | 2026-11-02 | 4 | 54 | 18 | 6 | 11 | 55 |
+| last60d | 2026-10-03 | 6 | 141 | 23 | 15 | 15 | 191 |
+| 90d | 2026-09-03 | 10 | 216 | 23 | 34 | 19 | 255 |
+| last180d | 2026-06-05 | 33 | 487 | 25 | 99 | 26 | 613 |
+| 360d | 2025-12-07 | 100 | 742 | 26 | 266 | 39 | 1158 |
+| last720d | 2024-12-12 | 100 | 742 | 26 | 266 | 39 | 1425 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [llmfit-v1.1.21-aarch64-apple-darwin.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-apple-darwin.tar.gz) | 7.2 MiB | `native/darwin/arm64` |
-| [llmfit-v1.1.21-aarch64-apple-darwin.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
-| [llmfit-v1.1.21-aarch64-pc-windows-msvc.zip](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-pc-windows-msvc.zip) | 6.5 MiB | `native/win/arm64` |
-| [llmfit-v1.1.21-aarch64-pc-windows-msvc.zip.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-pc-windows-msvc.zip.sha256) | 109 B | `native/win/arm64` |
-| [llmfit-v1.1.21-aarch64-unknown-linux-gnu.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-unknown-linux-gnu.tar.gz) | 7.7 MiB | `native/linux/arm64/glibc` |
-| [llmfit-v1.1.21-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
-| [llmfit-v1.1.21-aarch64-unknown-linux-musl.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-unknown-linux-musl.tar.gz) | 7.8 MiB | `native/linux/arm64/musl` |
-| [llmfit-v1.1.21-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-aarch64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/arm64/musl` |
-| [llmfit-v1.1.21-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-riscv64gc-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/riscv64/glibc` |
-| [llmfit-v1.1.21-riscv64gc-unknown-linux-gnu.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-riscv64gc-unknown-linux-gnu.tar.gz.sha256) | 116 B | `native/linux/riscv64/glibc` |
-| [llmfit-v1.1.21-x86_64-apple-darwin.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-apple-darwin.tar.gz) | 7.3 MiB | `native/darwin/x64` |
-| [llmfit-v1.1.21-x86_64-apple-darwin.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
-| [llmfit-v1.1.21-x86_64-pc-windows-msvc.zip](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-pc-windows-msvc.zip) | 6.8 MiB | `native/win/x64` |
-| [llmfit-v1.1.21-x86_64-pc-windows-msvc.zip.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
-| [llmfit-v1.1.21-x86_64-unknown-linux-gnu.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/x64/glibc` |
-| [llmfit-v1.1.21-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
-| [llmfit-v1.1.21-x86_64-unknown-linux-musl.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-unknown-linux-musl.tar.gz) | 8.1 MiB | `native/linux/x64/musl` |
-| [llmfit-v1.1.21-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.21/llmfit-v1.1.21-x86_64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/x64/musl` |
+| [llmfit-v1.1.22-aarch64-apple-darwin.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-apple-darwin.tar.gz) | 7.4 MiB | `native/darwin/arm64` |
+| [llmfit-v1.1.22-aarch64-apple-darwin.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
+| [llmfit-v1.1.22-aarch64-pc-windows-msvc.zip](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-pc-windows-msvc.zip) | 6.6 MiB | `native/win/arm64` |
+| [llmfit-v1.1.22-aarch64-pc-windows-msvc.zip.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-pc-windows-msvc.zip.sha256) | 109 B | `native/win/arm64` |
+| [llmfit-v1.1.22-aarch64-unknown-linux-gnu.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/arm64/glibc` |
+| [llmfit-v1.1.22-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
+| [llmfit-v1.1.22-aarch64-unknown-linux-musl.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-musl.tar.gz) | 7.9 MiB | `native/linux/arm64/musl` |
+| [llmfit-v1.1.22-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/arm64/musl` |
+| [llmfit-v1.1.22-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-riscv64gc-unknown-linux-gnu.tar.gz) | 7.9 MiB | `native/linux/riscv64/glibc` |
+| [llmfit-v1.1.22-riscv64gc-unknown-linux-gnu.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-riscv64gc-unknown-linux-gnu.tar.gz.sha256) | 116 B | `native/linux/riscv64/glibc` |
+| [llmfit-v1.1.22-x86_64-apple-darwin.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-apple-darwin.tar.gz) | 7.4 MiB | `native/darwin/x64` |
+| [llmfit-v1.1.22-x86_64-apple-darwin.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
+| [llmfit-v1.1.22-x86_64-pc-windows-msvc.zip](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-pc-windows-msvc.zip) | 7.0 MiB | `native/win/x64` |
+| [llmfit-v1.1.22-x86_64-pc-windows-msvc.zip.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
+| [llmfit-v1.1.22-x86_64-unknown-linux-gnu.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-gnu.tar.gz) | 7.9 MiB | `native/linux/x64/glibc` |
+| [llmfit-v1.1.22-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
+| [llmfit-v1.1.22-x86_64-unknown-linux-musl.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-musl.tar.gz) | 8.2 MiB | `native/linux/x64/musl` |
+| [llmfit-v1.1.22-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ llmfit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:08:18Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:27:43Z._
