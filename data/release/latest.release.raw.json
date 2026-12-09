@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7738175,
       "digest": "sha256:c52127f8373a86549a299dde2c1a48a132c77eb90abfe9ab09ebefaa161b433c",
-      "download_count": 703,
+      "download_count": 984,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:fd697d39f5a2016afb76f48c70276d8d71792806311ef6a077587e9dce17f524",
-      "download_count": 212,
+      "download_count": 301,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6943598,
       "digest": "sha256:4ef114f64ad5816932671200113ac9e0b186d95286c6b78359455a23a0bd2dea",
-      "download_count": 385,
+      "download_count": 429,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:3f2b1e48cc535cec9f4ed71a0a5004c0aaa62bf5b37855b4cb8b045872ad39ff",
-      "download_count": 168,
+      "download_count": 246,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-pc-windows-msvc.zip.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8215253,
       "digest": "sha256:086b781e56048bd24c5895fe43d8d994e2437de8f8904f2d232b780d3dd8d6fb",
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:b444eecfb2523bae581ff3f7474f33775f881cc64668aba1c6538b08755ae301",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8329443,
       "digest": "sha256:68d8714586a9a48b254630a83e2eb7cbcc6d63b32cb11769f2d54e8917325af5",
-      "download_count": 103,
+      "download_count": 116,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:d524074de76490661f367ee7817c321da3d6889f8cbb3266502a28a1b547b18c",
-      "download_count": 78,
+      "download_count": 85,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8283779,
       "digest": "sha256:a6d7d92f060ff7094b9a2802a7b3aee5459a092ec13fc6def704112cd3257239",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-riscv64gc-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 116,
       "digest": "sha256:4f48d213e20d13ba7480a6632c484b4499f1f1de880cbdc023ed7a86d04ee4c5",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-riscv64gc-unknown-linux-gnu.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7799362,
       "digest": "sha256:bc01359bf162b59202c79b5a02b8d22e52ff70bd99cf708cae3490c421483d0e",
-      "download_count": 77,
+      "download_count": 86,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-apple-darwin.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:f1c05ed279d8c6d118c20c3aa9855297f5ff243d88e2f5fea8dee014ac0ea4ea",
-      "download_count": 37,
+      "download_count": 41,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-apple-darwin.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 7307841,
       "digest": "sha256:cb798f48a361beaed9e59b916cb43266407782e11816e6adc64c0e5adfb1b8c4",
-      "download_count": 2822,
+      "download_count": 3120,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:4c2954479e01b58b6e60897cc2cd98ac7c75db1ffa743e681abc15b99b87d871",
-      "download_count": 188,
+      "download_count": 206,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-pc-windows-msvc.zip.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 8290252,
       "digest": "sha256:c4811590b9c0781ef00081d9da5aff3a985d78ee6348d92452dcf402a9c77726",
-      "download_count": 506,
+      "download_count": 546,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-gnu.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:52ab18ec363f33138581c5de358b68872375469ec7583ece5b0073bce0000c5f",
-      "download_count": 80,
+      "download_count": 89,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 8592267,
       "digest": "sha256:c92cafcf4edf214642ea141111e16091cf3c160767f16ea6bbb6d3772f709483",
-      "download_count": 870,
+      "download_count": 1009,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:25Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-musl.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:00c21f013c88216e67a275462c75618b7c5853d90c0e1541e8a6e9c90daff43e",
-      "download_count": 705,
+      "download_count": 804,
       "created_at": "2026-12-02T13:52:24Z",
       "updated_at": "2026-12-02T13:52:24Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.22/llmfit-v1.1.22-x86_64-unknown-linux-musl.tar.gz.sha256"
