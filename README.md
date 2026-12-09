@@ -32,27 +32,27 @@ Total: **996,109** lines of code across **672** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.1.22` (2026-12-02)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 39,670 · **Forks**: 2,583 · **Open issues**: 309 · **Contributors**: 170
+- **Stars**: 39,695 · **Forks**: 2,588 · **Open issues**: 310 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 751 · **Open PRs**: 35 · **Closed issues**: 267 · **Open issues**: 42 · **Commits**: 1433
+- **Releases**: 140 · **Merged PRs**: 752 · **Open PRs**: 36 · **Closed issues**: 267 · **Open issues**: 43 · **Commits**: 1434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 50 | 24 | 5 | 12 | 54 |
-| last60d | 2026-10-09 | 5 | 139 | 31 | 13 | 17 | 172 |
-| 90d | 2026-09-09 | 8 | 210 | 32 | 34 | 21 | 250 |
-| last180d | 2026-06-11 | 32 | 484 | 34 | 93 | 29 | 598 |
-| 360d | 2025-12-13 | 100 | 751 | 35 | 267 | 42 | 1166 |
-| last720d | 2024-12-18 | 100 | 751 | 35 | 267 | 42 | 1433 |
+| 30d | 2026-11-09 | 2 | 47 | 25 | 4 | 13 | 55 |
+| last60d | 2026-10-10 | 5 | 137 | 32 | 13 | 18 | 173 |
+| 90d | 2026-09-10 | 8 | 209 | 33 | 33 | 21 | 251 |
+| last180d | 2026-06-12 | 32 | 485 | 35 | 93 | 30 | 599 |
+| 360d | 2025-12-14 | 100 | 752 | 36 | 267 | 43 | 1167 |
+| last720d | 2024-12-19 | 100 | 752 | 36 | 267 | 43 | 1434 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for llmfit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:08:26Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:23:39Z._
