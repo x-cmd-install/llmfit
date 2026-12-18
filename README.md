@@ -37,22 +37,22 @@ Total: **1,018,411** lines of code across **700** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 41,390 · **Forks**: 2,723 · **Open issues**: 326 · **Contributors**: 198
+- **Stars**: 41,487 · **Forks**: 2,730 · **Open issues**: 326 · **Contributors**: 198
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 816 · **Open PRs**: 36 · **Closed issues**: 285 · **Open issues**: 41 · **Commits**: 1501
+- **Releases**: 144 · **Merged PRs**: 816 · **Open PRs**: 39 · **Closed issues**: 285 · **Open issues**: 41 · **Commits**: 1501
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 6 | 100 | 24 | 20 | 10 | 112 |
-| last60d | 2026-10-18 | 9 | 181 | 33 | 29 | 16 | 216 |
-| 90d | 2026-09-18 | 11 | 256 | 33 | 44 | 19 | 282 |
-| last180d | 2026-06-20 | 36 | 540 | 34 | 109 | 27 | 652 |
-| 360d | 2025-12-22 | 100 | 816 | 36 | 285 | 41 | 1234 |
-| last720d | 2024-12-27 | 100 | 816 | 36 | 285 | 41 | 1501 |
+| 30d | 2026-11-18 | 6 | 100 | 27 | 20 | 10 | 112 |
+| last60d | 2026-10-19 | 9 | 174 | 36 | 26 | 16 | 216 |
+| 90d | 2026-09-19 | 11 | 241 | 36 | 43 | 19 | 282 |
+| last180d | 2026-06-21 | 36 | 540 | 37 | 109 | 27 | 652 |
+| 360d | 2025-12-23 | 100 | 816 | 39 | 285 | 41 | 1234 |
+| last720d | 2024-12-28 | 100 | 816 | 39 | 285 | 41 | 1501 |
 
 ## Release assets
 
@@ -77,16 +77,6 @@ Total: **1,018,411** lines of code across **700** files in the top 5 languages.
 | [llmfit-v1.1.26-x86_64-unknown-linux-musl.tar.gz](https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-unknown-linux-musl.tar.gz) | 8.7 MiB | `native/linux/x64/musl` |
 | [llmfit-v1.1.26-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/llmfit). **6** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.1.26` | ✅ latest |
-| Homebrew | `1.1.26` | ✅ latest |
-| Nix unstable | `1.1.24` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for llmfit lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `llmfit` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +86,4 @@ Install metadata for llmfit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:32:25Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:17:20Z._
