@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8286378,
       "digest": "sha256:e3c46da804ea4abed70258651a4389daea526a428e9f99a843c0192f78111151",
-      "download_count": 1687,
+      "download_count": 1871,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:6a2a488abb7ee4b959253b99e8c2ddc9aa7b8b11fa6872a002674b5e7447573e",
-      "download_count": 189,
+      "download_count": 225,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7451911,
       "digest": "sha256:59bea311a01770b5d24abd85e93fb2e354d2e200c8bb2b24d460cf54177a9cd4",
-      "download_count": 1215,
+      "download_count": 1436,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:7fc8760ecfba3ae410a4b24bbe9220bc8189af6c2a7bc2727d1d0f283832663f",
-      "download_count": 228,
+      "download_count": 266,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-pc-windows-msvc.zip.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8765755,
       "digest": "sha256:017349a94614226b37a315e1557ec720b898a80d983bcd276a5af93503f93945",
-      "download_count": 96,
+      "download_count": 108,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:ec7ca70cc849e69e177dd8bd6e1901460558997a9603d275edb57805645abd79",
-      "download_count": 45,
+      "download_count": 47,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8883133,
       "digest": "sha256:35705cf476b9d972526cd04057b6ee4254d95c9f3905e6f8154aef6e56d094a0",
-      "download_count": 140,
+      "download_count": 151,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:189b351bc9a49617164f6102ee5e58659d2efab5f715c0f0ba8d7356e7234537",
-      "download_count": 99,
+      "download_count": 106,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8837883,
       "digest": "sha256:7f64afc819eec85ff7fdce11a0b9471591779297c8f876b88eaf5e87e1be26d6",
-      "download_count": 33,
+      "download_count": 36,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-riscv64gc-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 116,
       "digest": "sha256:8ee5bbe9bbe9f8d196fb8d57b3c087737949cf2c04122ddc14df5c3da32d32f5",
-      "download_count": 31,
+      "download_count": 33,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-riscv64gc-unknown-linux-gnu.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8360803,
       "digest": "sha256:bcd69998fb67b4c64df4ad31a26c7a29b0539581ead290debb6af42cea98354f",
-      "download_count": 131,
+      "download_count": 143,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-apple-darwin.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:90d65a0fdefc805dc80e2c059c7b2a1c3ebb59fdac937983a9241a71bffd2ea6",
-      "download_count": 51,
+      "download_count": 55,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-apple-darwin.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 7843065,
       "digest": "sha256:5c6dfa8e7b8ab4e8bdd267f107b2f892eedfe02245eb5ef3e37503f1ae468173",
-      "download_count": 4788,
+      "download_count": 5583,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:293e0200510a8e9119410a593bdecb473c4960ad8d917490da628b2b08525ca3",
-      "download_count": 446,
+      "download_count": 541,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-pc-windows-msvc.zip.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 8864172,
       "digest": "sha256:ff6960668b5394ecc7cb01df34855fa480122276badaaebb6c23eb1a936e5760",
-      "download_count": 800,
+      "download_count": 939,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-unknown-linux-gnu.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:6f98cec8502f0fce23ace6f84974fa078d22bbd782a1b10973376ed26688b435",
-      "download_count": 185,
+      "download_count": 225,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 9171309,
       "digest": "sha256:d8b509a1a22d0285862dbb7278f16c3070d1272b1ad1aeefe0e6ab0d884309f1",
-      "download_count": 1399,
+      "download_count": 1635,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:56Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-unknown-linux-musl.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:89113a1be2f893a18c8defff9d72a59a4544dbaaeaca418375695e07047c154e",
-      "download_count": 1133,
+      "download_count": 1337,
       "created_at": "2026-12-14T15:04:55Z",
       "updated_at": "2026-12-14T15:04:55Z",
       "browser_download_url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-unknown-linux-musl.tar.gz.sha256"
@@ -690,8 +690,8 @@
   "body": "## [1.1.26](https://github.com/AlexsJones/llmfit/compare/v1.1.25...v1.1.26) (2026-12-14)\n\n\n### Features\n\n* **cluster:** place several different models on one cluster ([#1380](https://github.com/AlexsJones/llmfit/issues/1380)) ([0f89d40](https://github.com/AlexsJones/llmfit/commit/0f89d40c83fe91223753b9d3e34841de4b829fe3))\n* **tui:** Cluster Plan model picker, Tab focus and add/remove models ([#1383](https://github.com/AlexsJones/llmfit/issues/1383)) ([c9e5e0a](https://github.com/AlexsJones/llmfit/commit/c9e5e0a30913916bd3539c1f7cf15173a57c22b6))\n\n## What's Changed\n* docs(readme): shrink the cluster section to a pointer by @AlexsJones in https://github.com/AlexsJones/llmfit/pull/1382\n* feat(cluster): place several different models on one cluster by @AlexsJones in https://github.com/AlexsJones/llmfit/pull/1380\n* feat(tui): Cluster Plan model picker, Tab focus and add/remove models by @AlexsJones in https://github.com/AlexsJones/llmfit/pull/1383\n* chore(main): release 1.1.26 by @AlexsJones in https://github.com/AlexsJones/llmfit/pull/1384\n\n\n**Full Changelog**: https://github.com/AlexsJones/llmfit/compare/v1.1.25...v1.1.26",
   "reactions": {
     "url": "https://api.github.com/repos/AlexsJones/llmfit/releases/481811894/reactions",
-    "total_count": 9,
-    "+1": 8,
+    "total_count": 10,
+    "+1": 9,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
