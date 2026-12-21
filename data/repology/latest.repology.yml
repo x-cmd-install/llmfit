@@ -1,26 +1,3 @@
-- repo: arch
-  subrepo: extra
-  srcname: llmfit
-  binname: llmfit
-  visiblename: llmfit
-  version: 1.1.26
-  origversion: 1.1.26-1
-  status: newest
-  summary: CLI tool to tell which LLM models will run best on your hardware
-  licenses:
-    - MIT
-- repo: aur
-  srcname: llmfit-bin
-  binname: llmfit-bin
-  visiblename: llmfit-bin
-  version: 1.1.26
-  origversion: 1.1.26-1
-  status: newest
-  summary: CLI tool to tell which LLM models will run best on your hardware
-  maintainers:
-    - dominiquini@aur
-  licenses:
-    - MIT
 - repo: alt_p11
   srcname: llmfit
   binnames:
@@ -53,6 +30,29 @@
     - MIT
   categories:
     - Sciences/Computer science
+- repo: arch
+  subrepo: extra
+  srcname: llmfit
+  binname: llmfit
+  visiblename: llmfit
+  version: 1.1.26
+  origversion: 1.1.26-1
+  status: newest
+  summary: CLI tool to tell which LLM models will run best on your hardware
+  licenses:
+    - MIT
+- repo: aur
+  srcname: llmfit-bin
+  binname: llmfit-bin
+  visiblename: llmfit-bin
+  version: 1.1.26
+  origversion: 1.1.26-1
+  status: newest
+  summary: CLI tool to tell which LLM models will run best on your hardware
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: llmfit-git
   binname: llmfit-git
@@ -68,9 +68,9 @@
 - repo: chocolatey
   binname: llmfit
   visiblename: llmfit
-  version: 1.1.24
+  version: 1.1.26
   origversion: null
-  status: outdated
+  status: newest
   summary: Hundreds of models & providers. One command to find what runs on your hardware
 - repo: homebrew
   srcname: llmfit
@@ -90,9 +90,9 @@
   srcname: llm/llmfit
   binname: llmfit
   visiblename: llmfit
-  version: 1.1.22
+  version: 1.1.26
   origversion: null
-  status: outdated
+  status: newest
   summary: A terminal tool for finding best fitted LLM models for your machine.
   maintainers:
     - i0ntempest@macports
@@ -106,9 +106,9 @@
   srcname: llmfit
   binname: llmfit
   visiblename: llmfit
-  version: 1.1.20
-  origversion: 1.1.20-1
-  status: outdated
+  version: 1.1.26
+  origversion: 1.1.26-1
+  status: newest
   summary: CLI tool to tell which LLM models will run best on your hardware
   licenses:
     - MIT
@@ -159,9 +159,9 @@
 - repo: nix_unstable
   srcname: llmfit
   visiblename: llmfit
-  version: 1.1.24
+  version: 1.1.26
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI to find LLM models right sized for the system's RAM, CPU, and GPU
   maintainers:
     - mail@beyermatthias.de
