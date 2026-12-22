@@ -35,8 +35,8 @@
   srcname: llmfit
   binname: llmfit
   visiblename: llmfit
-  version: 1.1.26
-  origversion: 1.1.26-1
+  version: 1.1.27
+  origversion: 1.1.27-1
   status: newest
   summary: CLI tool to tell which LLM models will run best on your hardware
   licenses:
@@ -45,8 +45,8 @@
   srcname: llmfit-bin
   binname: llmfit-bin
   visiblename: llmfit-bin
-  version: 1.1.26
-  origversion: 1.1.26-1
+  version: 1.1.27
+  origversion: 1.1.27-1
   status: newest
   summary: CLI tool to tell which LLM models will run best on your hardware
   maintainers:
@@ -70,14 +70,14 @@
   visiblename: llmfit
   version: 1.1.26
   origversion: null
-  status: newest
+  status: outdated
   summary: Hundreds of models & providers. One command to find what runs on your hardware
 - repo: homebrew
   srcname: llmfit
   visiblename: llmfit
   version: 1.1.26
   origversion: null
-  status: newest
+  status: outdated
   summary: Find what models run on your hardware
 - repo: homebrew
   srcname: llmfit
@@ -92,7 +92,7 @@
   visiblename: llmfit
   version: 1.1.26
   origversion: null
-  status: newest
+  status: outdated
   summary: A terminal tool for finding best fitted LLM models for your machine.
   maintainers:
     - i0ntempest@macports
@@ -108,7 +108,7 @@
   visiblename: llmfit
   version: 1.1.26
   origversion: 1.1.26-1
-  status: newest
+  status: outdated
   summary: CLI tool to tell which LLM models will run best on your hardware
   licenses:
     - MIT
@@ -119,7 +119,7 @@
   visiblename: llmfit
   version: 1.1.26
   origversion: 1.1.26-1
-  status: newest
+  status: outdated
   summary: CLI tool to tell which LLM models will run best on your hardware
   licenses:
     - MIT
@@ -128,8 +128,8 @@
   srcname: llmfit
   binname: llmfit
   visiblename: llmfit
-  version: 1.1.26
-  origversion: 1.1.26-1
+  version: 1.1.27
+  origversion: 1.1.27-1
   status: newest
   summary: CLI tool to tell which LLM models will run best on your hardware
   licenses:
@@ -161,7 +161,7 @@
   visiblename: llmfit
   version: 1.1.26
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI to find LLM models right sized for the system's RAM, CPU, and GPU
   maintainers:
     - mail@beyermatthias.de
@@ -171,7 +171,7 @@
   subrepo: main
   binname: llmfit
   visiblename: llmfit
-  version: 1.1.26
+  version: 1.1.27
   origversion: null
   status: newest
   licenses:
