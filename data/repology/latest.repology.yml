@@ -20,9 +20,9 @@
     - llmfit
     - llmfit-debuginfo
   visiblename: llmfit
-  version: 1.1.25
-  origversion: 1.1.25-alt1
-  status: outdated
+  version: 1.1.27
+  origversion: 1.1.27-alt1
+  status: newest
   summary: Hundreds of models & providers
   maintainers:
     - sirius@altlinux.org
@@ -75,9 +75,9 @@
 - repo: homebrew
   srcname: llmfit
   visiblename: llmfit
-  version: 1.1.26
+  version: 1.1.27
   origversion: null
-  status: outdated
+  status: newest
   summary: Find what models run on your hardware
 - repo: homebrew
   srcname: llmfit
@@ -117,9 +117,9 @@
   srcname: llmfit
   binname: llmfit
   visiblename: llmfit
-  version: 1.1.26
-  origversion: 1.1.26-1
-  status: outdated
+  version: 1.1.27
+  origversion: 1.1.27-1
+  status: newest
   summary: CLI tool to tell which LLM models will run best on your hardware
   licenses:
     - MIT
@@ -159,9 +159,9 @@
 - repo: nix_unstable
   srcname: llmfit
   visiblename: llmfit
-  version: 1.1.26
+  version: 1.1.27
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI to find LLM models right sized for the system's RAM, CPU, and GPU
   maintainers:
     - mail@beyermatthias.de
@@ -174,5 +174,29 @@
   version: 1.1.27
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llmfit-bin
+  binname: llmfit-bin
+  visiblename: llmfit-bin
+  version: 1.1.27
+  origversion: 1.1.27-1
+  status: newest
+  summary: CLI tool to tell which LLM models will run best on your hardware
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llmfit-git
+  binname: llmfit-git
+  visiblename: llmfit-git
+  version: 0.9.35.r0.gc50d135
+  origversion: 0.9.35.r0.gc50d135-1
+  status: rolling
+  summary: Hundreds of models & providers. One command to find what runs on your hardware.
+  maintainers:
+    - anelgarhy@aur
   licenses:
     - MIT
