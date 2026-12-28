@@ -1,0 +1,184 @@
+about:
+  description: "Hundreds of models & providers. One command to find what runs on your hardware."
+  license: MIT
+  homepage: 
+  head: b28bd0e
+  archived: false
+  latestVersion: "v1.1.28"
+  latestRelease: "v1.1.28"
+  latestPrerelease: ""
+  collectedAt: 2026-12-28T06:13:11Z
+timeline:
+  created: 2026-02-15
+  lastCommit: 2026-12-27
+  lastVersion: 2026-12-27
+  lastRelease: 2026-12-27
+  lastPrerelease: 
+popularity:
+  star: 42044
+  watcher: 115
+  fork: 2781
+  release: 146
+  contributor: 224
+  pullRequest: 1146
+  issue: 338
+language:
+  Rust: 4222763
+  Python: 356872
+  JavaScript: 195122
+  CSS: 35657
+  Shell: 18039
+  Tape: 7005
+  HTML: 3932
+  Makefile: 3013
+  Dockerfile: 2821
+  Nix: 1419
+totalBytes: 4846643
+recent:
+  last30d:
+    since: 2026-11-28
+    release: 7
+    mergedPR: 141
+    openPR: 33
+    closedIssue: 29
+    openIssue: 10
+    commit: 140
+  last60d:
+    since: 2026-10-29
+    release: 10
+    mergedPR: 207
+    openPR: 39
+    closedIssue: 38
+    openIssue: 12
+    commit: 198
+  last90d:
+    since: 2026-09-29
+    release: 12
+    mergedPR: 287
+    openPR: 39
+    closedIssue: 54
+    openIssue: 16
+    commit: 333
+  last180d:
+    since: 2026-07-01
+    release: 35
+    mergedPR: 585
+    openPR: 40
+    closedIssue: 123
+    openIssue: 22
+    commit: 651
+  last360d:
+    since: 2026-01-02
+    release: 100
+    mergedPR: 880
+    openPR: 41
+    closedIssue: 302
+    openIssue: 36
+    commit: 1300
+  last720d:
+    since: 2025-01-07
+    release: 100
+    mergedPR: 880
+    openPR: 41
+    closedIssue: 302
+    openIssue: 36
+    commit: 1567
+total:
+  release: 146
+  mergedPR: 880
+  openPR: 41
+  closedIssue: 302
+  openIssue: 36
+  commit: 1567
+---
+path: /home/runner/.x-repo/github.com/AlexsJones/llmfit
+collectedAt: 2026-12-28T06:13:26Z
+loc:
+  Json:
+    code: 1019239
+    comments: 0
+    blanks: 0
+    files: 617
+  Rust:
+    code: 92029
+    comments: 5228
+    blanks: 8346
+    files: 60
+  Python:
+    code: 6887
+    comments: 710
+    blanks: 978
+    files: 14
+  Jsx:
+    code: 2888
+    comments: 16
+    blanks: 285
+    files: 14
+  JavaScript:
+    code: 2818
+    comments: 22
+    blanks: 175
+    files: 14
+  Css:
+    code: 1492
+    comments: 75
+    blanks: 232
+    files: 3
+  Yaml:
+    code: 1442
+    comments: 0
+    blanks: 33
+    files: 2
+  Sh:
+    code: 346
+    comments: 89
+    blanks: 78
+    files: 6
+  Toml:
+    code: 272
+    comments: 6
+    blanks: 33
+    files: 6
+  Html:
+    code: 102
+    comments: 1
+    blanks: 3
+    files: 3
+  Makefile:
+    code: 66
+    comments: 27
+    blanks: 22
+    files: 2
+  Svg:
+    code: 64
+    comments: 14
+    blanks: 13
+    files: 1
+  Nix:
+    code: 39
+    comments: 1
+    blanks: 7
+    files: 1
+  Dockerfile:
+    code: 31
+    comments: 33
+    blanks: 15
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5559
+    blanks: 2111
+    files: 27
+  Text:
+    code: 0
+    comments: 52
+    blanks: 5
+    files: 16
+total:
+  code: 1128122
+  comments: 17683
+  blanks: 12686
+  files: 787
+---
+
+---
