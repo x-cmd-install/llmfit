@@ -14,12 +14,12 @@ x install llmfit
 
 ## Code insight
 
-Total: **1,129,160** lines of code across **724** files in the top 5 languages.
+Total: **1,128,436** lines of code across **725** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 1,019,486 | 0 | 0 | 621 |
-| Rust | 93,088 | 5,298 | 8,426 | 60 |
+| Json | 1,018,540 | 0 | 0 | 621 |
+| Rust | 93,310 | 5,307 | 8,444 | 61 |
 | Python | 7,026 | 721 | 1,010 | 15 |
 | Jsx | 2,888 | 16 | 285 | 14 |
 | JavaScript | 2,818 | 22 | 175 | 14 |
@@ -32,27 +32,27 @@ Total: **1,129,160** lines of code across **724** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.1.28` (2026-12-27)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 42,248 · **Forks**: 2,800 · **Open issues**: 342 · **Contributors**: 229
+- **Stars**: 42,561 · **Forks**: 2,816 · **Open issues**: 345 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 146 · **Merged PRs**: 897 · **Open PRs**: 52 · **Closed issues**: 306 · **Open issues**: 36 · **Commits**: 1584
+- **Releases**: 146 · **Merged PRs**: 904 · **Open PRs**: 58 · **Closed issues**: 306 · **Open issues**: 39 · **Commits**: 1591
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 7 | 141 | 44 | 29 | 8 | 157 |
-| last60d | 2026-11-02 | 10 | 209 | 46 | 42 | 12 | 215 |
-| 90d | 2026-10-03 | 12 | 296 | 50 | 52 | 15 | 350 |
-| last180d | 2026-07-05 | 32 | 581 | 51 | 126 | 22 | 668 |
-| 360d | 2026-01-06 | 100 | 897 | 52 | 306 | 36 | 1317 |
-| last720d | 2025-01-11 | 100 | 897 | 52 | 306 | 36 | 1584 |
+| 30d | 2026-12-03 | 6 | 145 | 50 | 28 | 11 | 164 |
+| last60d | 2026-11-03 | 10 | 208 | 52 | 41 | 14 | 222 |
+| 90d | 2026-10-04 | 12 | 303 | 56 | 52 | 18 | 357 |
+| last180d | 2026-07-06 | 31 | 583 | 57 | 125 | 25 | 675 |
+| 360d | 2026-01-07 | 100 | 904 | 58 | 306 | 39 | 1324 |
+| last720d | 2025-01-12 | 100 | 904 | 58 | 306 | 39 | 1591 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for llmfit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:44:49Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:03:29Z._
